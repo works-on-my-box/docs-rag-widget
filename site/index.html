@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acme Scheduler — scheduling that gets out of the way</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/">Acme Scheduler</a>
+  <nav><a href="/docs/getting-started.html">Docs</a><a href="/docs/pricing.html">Pricing</a><a class="btn" href="#">Sign in</a></nav>
+</header>
+
+<main class="hero">
+  <span class="pill">Fictional product · live demo of a docs chat widget</span>
+  <h1>Scheduling that gets out of the way</h1>
+  <p>Share one link, let customers pick a time, and watch bookings land in your calendar, your CRM and your Slack — automatically.</p>
+  <p class="cta"><a class="btn primary" href="/docs/getting-started.html">Read the docs</a><a class="btn" href="#" onclick="window.DocsChat && DocsChat.open(); return false;">Ask the docs assistant</a></p>
+</main>
+
+<section class="features">
+  <div><h3>Calendars in sync</h3><p>Google Calendar and Microsoft 365 busy times, refreshed every five minutes.</p></div>
+  <div><h3>Paid bookings</h3><p>Charge for sessions through Stripe with no platform fee.</p></div>
+  <div><h3>Built for teams</h3><p>Round-robin and collective event types, CRM sync and webhooks.</p></div>
+</section>
+
+<section class="docs-grid">
+  <h2>Documentation</h2>
+  <ul>
+    <li><a href="/docs/getting-started.html">Getting started</a></li>
+    <li><a href="/docs/pricing.html">Pricing and plans</a></li>
+    <li><a href="/docs/integrations.html">Integrations</a></li>
+    <li><a href="/docs/api-keys.html">API keys</a></li>
+    <li><a href="/docs/webhooks.html">Webhooks</a></li>
+    <li><a href="/docs/billing-refunds.html">Billing and refunds</a></li>
+    <li><a href="/docs/troubleshooting.html">Troubleshooting</a></li>
+    <li><a href="/docs/faq.html">FAQ</a></li>
+  </ul>
+  <p class="hint">Try the chat bubble in the corner: it answers from these pages and links the sections it used.</p>
+</section>
+
+<footer class="foot">© Acme Scheduler — a fictional product used to demo the docs chat widget.</footer>
+
+<!-- The whole integration: one script tag. -->
+<script src="/widget.js" data-endpoint="/api/chat"></script>
+</body>
+</html>

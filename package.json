@@ -1,0 +1,18 @@
+{
+  "name": "docs-rag-widget",
+  "version": "1.0.0",
+  "description": "Embeddable 'ask the docs' chat widget: static site + one script tag + a tiny Node RAG backend (BM25 retrieval, any OpenAI-compatible LLM, BYOK).",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build-docs": "node server/build-docs.js",
+    "build-index": "node server/build-index.js",
+    "build": "npm run build-docs && npm run build-index",
+    "prestart": "npm run build",
+    "start": "node server/server.js",
+    "test": "node --test test/",
+    "record-demo": "node scripts/record-demo.mjs"
+  }
+}
