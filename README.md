@@ -117,7 +117,7 @@ scripts/         record-demo.mjs (dev-only, records demo.gif; needs Playwright +
 
 ---
 
-Built by **{Founder Name}** — [Upwork]({upwork-profile-link}) · [Fiverr]({fiverr-gig-link}).
+Built by **Oleg Naryzhnykh** — [Upwork](https://www.upwork.com/freelancers/~01c66d93b36ab6342b) · [Fiverr](https://www.fiverr.com/sellerdesk/build-an-ai-chatbot-trained-on-your-docs-as-a-website-chat-widget-rag).
 Want this on your docs? Send me the URL of your documentation; fixed price, delivered in 3–5 days, everything in writing (no calls needed).
 
 MIT License.
